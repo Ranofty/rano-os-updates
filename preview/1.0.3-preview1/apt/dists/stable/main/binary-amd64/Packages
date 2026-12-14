@@ -1,0 +1,18 @@
+Package: rano-backup
+Architecture: all
+Version: 1.0.3~preview1
+Priority: optional
+Section: utils
+Maintainer: Ranofty <os@rano.local>
+Installed-Size: 36
+Depends: python3, gpg, gpg-agent, gpgconf
+Filename: pool/main/rano-backup_1.0.3~preview1_all.deb
+Size: 5666
+MD5sum: 8f9d7d8482995793c7f234344be3d386
+SHA1: 85ba3a0c8854bfa2f24a5a1076204457a0872d79
+SHA256: 4ac1e94a5e6799aed55cb11df798e5be4cab39e7c3a9c133a152a3976cb3d114
+SHA512: e4b8ddf23be75e4fb4d1bfccb3a1bfa8565bf11b72a777264b9f9c3bdb49db650f14fdc8926764a19c0a91d45ba07bd68c14971b1e15954aa2a02529c2979474
+Description: Rano OS local encrypted backups
+ Creates and restores authenticated archives for selected files and learning data.
+X-Rano-Release-Notes: Repeated restores now get separate numbered folders when their original destination is already in use.
+
