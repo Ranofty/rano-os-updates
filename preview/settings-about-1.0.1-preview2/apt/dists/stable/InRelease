@@ -1,0 +1,31 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Acquire-By-Hash: yes
+Architectures: amd64 all
+Codename: stable
+Components: main
+Date: Mon, 14 Dec 2026 20:05:52 +0000
+Valid-Until: Wed, 13 Jan 2027 20:05:52 +0000
+Label: Rano OS
+Origin: Rano OS
+Suite: stable
+MD5Sum:
+ 72d149140301d6b75caeee1b4804563e             1164 main/binary-amd64/Packages
+ d11fe1e486b7896036f2f340090a2aea              762 main/binary-amd64/Packages.gz
+SHA1:
+ 2e4945a001eae89a83ddbc8ade795d8ae70ed255             1164 main/binary-amd64/Packages
+ 8d6c42dce081bbc3c2ad5f3aa67ea99b7d472bc0              762 main/binary-amd64/Packages.gz
+SHA256:
+ 0d513f606d4e9cb396de4555780e3fce0de694857fbb4acf6542b3570f51d504             1164 main/binary-amd64/Packages
+ 8ac91e0c245d283834793d9be4b213d6f3b74222e5aa4c07958ae3e0dfb107d5              762 main/binary-amd64/Packages.gz
+SHA512:
+ e9d844567bde642a503f18d9ae200b9d51a24906166eeb48a37f58afcde63d09a1017903adf01c41e323ad4541d2db023f83535d2fda90f03024b03d048fe30a             1164 main/binary-amd64/Packages
+ 1dacaab6562be2f60a15029583f067e37dc2fbe14a9792ed53af858a8f0f31161c7c09697cd2b634d7429924d2a7ec70674022e63ea47815ae7532b5356a5208              762 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQRgfHWxtDrHyc8+GEN7BOSw31IV0AUCayBMIAAKCRB7BOSw31IV
+0OB9AP9Rv2xCzwzbrmcdbGLj7fA8jYJ1EGJbUdCUy1DQgwyp8AEAs+BNRyvjfYJP
+Yn6ZAgalow5clj9CDc7klXRtqXxlMgU=
+=5nJO
+-----END PGP SIGNATURE-----

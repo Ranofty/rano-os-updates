@@ -1,0 +1,18 @@
+Package: rano-settings
+Architecture: amd64
+Version: 1.0.1~preview2
+Priority: optional
+Section: utils
+Maintainer: Ranofty <os@rano.local>
+Installed-Size: 50776
+Depends: libgtk-3-0t64, libstdc++6, rano-theme, rano-parent-control, rano-bridge, rano-learning-centre, rano-backup, kdialog, kscreen, kde-spectacle (>= 6.4~), qt6-multimedia, ffmpeg, qv4l2, v4l-utils, plasma-discover (>= 6~), plasma-systemmonitor (>= 6~), packagekit, plasma-firewall (>= 6~), ufw, timeshift, pkexec, gir1.2-gtk-3.0, python3-gi, dnsmasq-base
+Filename: pool/main/rano-settings_1.0.1~preview2_amd64.deb
+Size: 33887138
+MD5sum: e813eaa1955ed0e08ccaae6d2f8b51c0
+SHA1: 0623be4606ddf93aeec512b7490137822963582f
+SHA256: 5748aeeac4b821c333cc72cc4144764770b46acc43c1fe0d0805cf4aad3ecdd5
+SHA512: 35fcbda8a1ce7727fb490f87fe28356b7759dd589814e271067f72c714216b10d51241d804d9fa68777a6f33ba7cef7a8aac3b57059445da45843f5da0e3b79b
+Description: Rano OS display, appearance and system settings
+ Configure displays, text size, desktop appearance and system preferences.
+X-Rano-Release-Notes: About shows the full installed OS release and Backup & Restore version, and hides the QEMU machine reference year.
+
